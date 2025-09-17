@@ -1,0 +1,106 @@
+/* comentario en CSS */
+/* ? selector universal: Aplicar un margen y relleno de base para todos los elementos*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;/*parte del modelo de caja*/
+}
+/* selector ID: estilizar el contenido principal */
+/* signo de # para ID */
+#blue{
+    width: 300px;
+    margin: 20px auto;/*centrar horizontalmente*/
+    padding: 50px;
+    border: 2px solid #290dfc;
+    font-size: 16px;
+    color: #1f0bd8;
+    border-radius: 12px;/*bordes redondeados*/
+    box-shadow: 0 4px 8px rgba(11, 47, 144, 0.2);/*sombra*/
+    background-color: #f9f9f9;/*color de fondo*/}
+
+    
+    .blue1{
+        font-size: 16px;
+        color: #1f0bd8;
+        margin-bottom: 15px;
+    }
+
+    /* selector por etiquetas: todos los enlaces (a) tendr[an el mismo estilo "*/
+    a{
+        text-decoration: none;/*sin subrayado*/
+    }
+    .link{
+        color: inline-block;
+        padding: 8px 12px;
+        font-weight: bold;
+    }
+    .link:hover{
+        background-color: #3e3174;
+        color: #fff;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
+#red{
+    width: 300px;
+    margin: 20px auto;/*centrar horizontalmente*/
+    padding: 50px;
+    border: 2px solid #c62c34;
+    border-radius: 12px;/*bordes redondeados*/
+    box-shadow: 0 4px 8px rgba(11, 47, 144, 0.2);/*sombra*/
+    background-color: #f9f9f9;/*color de fondo*/}
+
+    
+    .red1{
+        font-size: 16px;
+        color: #e40f0f;
+        margin-bottom: 15px;
+    }
+
+    /* selector por etiquetas: todos los enlaces (a) tendr[an el mismo estilo "*/
+    a{
+        text-decoration: none;/*sin subrayado*/
+    }
+    .link{
+        color: inline-block;
+        padding: 8px 12px;
+        font-weight: bold;
+    }
+    .link:hover{
+        background-color: #3e3174;
+        color: #fff;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
+#green{
+    width: 300px;
+    margin: 20px auto;/*centrar horizontalmente*/
+    padding: 50px;
+    border: 2px solid #0dfc71;
+    font-size: 16px;
+    color: #1f0bd8;
+    border-radius: 12px;/*bordes redondeados*/
+    box-shadow: 0 4px 8px rgba(11, 47, 144, 0.2);/*sombra*/
+    background-color: #f9f9f9;/*color de fondo*/}
+
+    
+    .green1{
+        font-size: 16px;
+        color: #0dfc71;
+        margin-bottom: 15px;
+    }
+
+    /* selector por etiquetas: todos los enlaces (a) tendr[an el mismo estilo "*/
+    a{
+        text-decoration: none;/*sin subrayado*/
+    }
+    .link{
+        color: inline-block;
+        padding: 8px 12px;
+        font-weight: bold;
+    }
+    .link:hover{
+        background-color: #3e3174;
+        color: #fff;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
